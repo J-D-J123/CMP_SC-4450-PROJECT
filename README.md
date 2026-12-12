@@ -37,7 +37,7 @@ The start rule of every grammar is `program`. The output of the parser is the pa
 - **Joey Johnson**
 - **Mason Curtiss**
 - **Tiyah Jackman**
-- **Connor**
+- **Connor Bailey**
 - **Tim Comish**
 
 ---
@@ -218,5 +218,5 @@ python run_parser.py project_input.py
 
 > ADD VIDEO LINK.
 
-**Project demo:** [Watch on YouTube](https://youtube.com/video-link)
+**Project demo:** [Watch on YouTube](https://youtu.be/rWYVMZHHxxk)
 
