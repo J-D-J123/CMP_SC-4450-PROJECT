@@ -216,7 +216,6 @@ python run_parser.py project_input.py
 
 ## Demo Video
 
-> ADD VIDEO LINK.
 
 **Project demo:** [Watch on YouTube](https://youtu.be/rWYVMZHHxxk)
 
